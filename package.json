@@ -1,0 +1,18 @@
+{
+  "name": "webxr-ar-video-3d",
+  "version": "1.0.0",
+  "description": "WebXR AR application with 3D video using Three.js",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server -p 8080 -c-1",
+    "dev": "npx live-server --port=8080",
+    "https": "npx http-server -p 8080 -S -C cert.pem -K key.pem"
+  },
+  "keywords": ["webxr", "ar", "threejs", "video", "3d"],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  }
+}
